@@ -48,9 +48,9 @@ const menuData = [
     description: "Available per dozen - serves 3-4 people",
     image: pic4,
     items: [
-      { name: "Steak", price: "Contact" },
-      { name: "Chicken", price: "Contact" },
-      { name: "Cheese & Mushroom", price: "Contact" },
+      { name: "Steak", price: "R135" },
+      { name: "Chicken", price: "R125" },
+      { name: "Cheese & Mushroom", price: "R100" },
     ]
   },
   {
@@ -58,9 +58,9 @@ const menuData = [
     description: "Available per dozen - serves 3-4 people",
     image: pic5,
     items: [
-      { name: "Mini Subs - Cheese & Mushroom", price: "Contact" },
-      { name: "Mini Subs - Chicken", price: "Contact" },
-      { name: "Mini Subs - Steak", price: "Contact" },
+      { name: "Mini Subs - Cheese & Mushroom", price: "R120" },
+      { name: "Mini Subs - Chicken", price: "R125" },
+      { name: "Mini Subs - Steak", price: "R135" },
       
     ]
   },
@@ -91,8 +91,8 @@ const menuData = [
     description: "Available per dozen - serves 2-3 people",
     image: pic8,
     items: [
-      { name: "Steak", price: "Contact" },
-      { name: "Chicken", price: "Contact" },
+      { name: "Steak", price: "R135" },
+      { name: "Chicken", price: "R120" },
     ]
   },
   {
@@ -112,7 +112,7 @@ const menuData = [
     description: "Baked or fried options available",
     image: pic10,
     items: [
-      { name: "Fish Cakes", price: "Contact", description: "Serves 3-4 people" },
+      { name: "Fish Cakes", price: "R80", description: "Serves 3-4 people" },
     ]
   },
   {
