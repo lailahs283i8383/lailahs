@@ -60,7 +60,7 @@ export function Footer() {
         <h4 className="font-bold mb-4 text-pink-300">Follow Us</h4>
         <div className="space-y-3">
           <a 
-            href="https://instagram.com/Lailahs" 
+            href="https://www.instagram.com/__lailahs__?igsh=MTU5dzI3MnBtdHN3dA==" 
             target="_blank" 
             rel="noopener noreferrer"
             className="flex items-center gap-2 text-sm text-gray-300 hover:text-pink-300 transition-colors"
