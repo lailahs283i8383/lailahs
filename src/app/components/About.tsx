@@ -45,7 +45,7 @@ export function About() {
                 </motion.div>
                 <div className="flex items-center gap-2 text-sm text-gray-600">
                   <Instagram className="h-4 w-4 text-pink-500" />
-                  <a href="https://instagram.com/ShazIahEssa" target="_blank" rel="noopener noreferrer" className="hover:text-pink-500 transition-colors">
+                  <a href="https://www.instagram.com/shaziah_essa?igsh=MzJ5ZzI5ZHlwOTZo" target="_blank" rel="noopener noreferrer" className="hover:text-pink-500 transition-colors">
                     @Shaziah Essa
                   </a>
                 </div>
@@ -73,7 +73,7 @@ export function About() {
                 <div className="space-y-2">
                   <div className="flex items-center gap-2 text-sm">
                     <Instagram className="h-4 w-4 text-pink-500" />
-                    <a href="https://instagram.com/Lailahs" target="_blank" rel="noopener noreferrer" className="hover:text-pink-500 transition-colors">
+                    <a href="https://www.instagram.com/__lailahs__?igsh=MTU5dzI3MnBtdHN3dA==" target="_blank" rel="noopener noreferrer" className="hover:text-pink-500 transition-colors">
                       @Lailahs
                     </a>
                   </div>
