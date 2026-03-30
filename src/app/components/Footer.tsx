@@ -69,7 +69,7 @@ export function Footer() {
             @Lailahs
           </a>
           <a 
-            href="https://tiktok.com/@Lailahs" 
+            href="https://www.tiktok.com/@__lailahs__?_r=1&_t=ZS-956UiCSYyf4" 
             target="_blank" 
             rel="noopener noreferrer"
             className="flex items-center gap-2 text-sm text-gray-300 hover:text-pink-300 transition-colors"
