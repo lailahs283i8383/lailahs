@@ -65,7 +65,7 @@ export function Header() {
             <motion.a
               whileHover={{ scale: 1.2, rotate: -5 }}
               transition={{ type: 'spring', stiffness: 400 }}
-              href="https://tiktok.com/@Lailahs"
+              href="https://www.tiktok.com/@__lailahs__?_r=1&_t=ZS-956UiCSYyf4"
               target="_blank"
               rel="noopener noreferrer"
               className="text-gray-600 hover:text-pink-500 transition-colors"
