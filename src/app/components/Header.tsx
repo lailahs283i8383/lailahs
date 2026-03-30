@@ -55,7 +55,7 @@ export function Header() {
             <motion.a
               whileHover={{ scale: 1.2, rotate: 5 }}
               transition={{ type: 'spring', stiffness: 400 }}
-              href="https://instagram.com/Lailahs"
+              href="https://www.instagram.com/__lailahs__?igsh=MTU5dzI3MnBtdHN3dA=="
               target="_blank"
               rel="noopener noreferrer"
               className="text-gray-600 hover:text-pink-500 transition-colors"
